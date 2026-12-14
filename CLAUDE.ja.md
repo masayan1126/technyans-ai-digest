@@ -70,24 +70,20 @@ technyanComment?: string
 5. **フォーマットの一貫性** - 既存の記事フォーマット（フロントマター、セクション構造）に従う
 6. **カテゴリ制限** - スキーマ enum で定義されたカテゴリのみ使用
 
-## AI ニュース & X 投稿スキル（プラグイン）
+## AI ニューススキル（プラグイン）
 
 このプロジェクトは `masayan-uni-plugins` から以下のプラグインを使用しています：
 
 1. **ai-news-fetcher** - Web から AI ニュースを収集し記事を作成
-2. **technyan-x-post-generator** - Tech-nyan キャラクターの X 投稿案を生成
 
 ### 使用方法
 
 ```bash
 # AI ニュースを収集して記事を作成
 /ai-news-fetcher:fetch-ai-news
-
-# 作成した記事から X 投稿案を生成
-/technyan-x-post-generator:generate-x-post
 ```
 
-> **注意**: これらのプラグインは `.claude/settings.local.json` の `enabledPlugins` で設定されています。
+> **注意**: このプラグインは `.claude/settings.local.json` の `enabledPlugins` で設定されています。
 
 ### ai-news-fetcher 動作の上書き設定
 
