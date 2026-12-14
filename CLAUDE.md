@@ -70,24 +70,20 @@ When collecting multiple news stories, follow these rules:
 5. **Format consistency** - Follow existing article format (frontmatter, section structure)
 6. **Category restrictions** - Use ONLY categories defined in the schema enum
 
-## AI News & X Post Skills (Plugins)
+## AI News Skill (Plugin)
 
-This project uses the following plugins from `masayan-uni-plugins`:
+This project uses the following plugin from `masayan-uni-plugins`:
 
 1. **ai-news-fetcher** - Collects AI news from the web and creates articles
-2. **technyan-x-post-generator** - Generates X post drafts for Tech-nyan character
 
 ### Usage
 
 ```bash
 # Collect AI news and create articles
 /ai-news-fetcher:fetch-ai-news
-
-# Generate X post drafts from created articles
-/technyan-x-post-generator:generate-x-post
 ```
 
-> **Note**: These plugins are configured in `.claude/settings.local.json` under `enabledPlugins`.
+> **Note**: This plugin is configured in `.claude/settings.local.json` under `enabledPlugins`.
 
 ### ai-news-fetcher Overrides
 
